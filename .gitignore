@@ -4,3 +4,4 @@ pids/
 .DS_Store
 certs/
 *.log
+.mvn-repo/
